@@ -114,6 +114,33 @@ git clone https://github.com/yourusername/intentos.git
 cd intentos
 ```
 
+### 2. Git Commands Used for Project Setup
+```bash
+# Add backend files to staging
+git add backend/
+
+# Commit backend changes
+git commit -m "Add complete backend and frontend code
+
+- Backend: FastAPI app, AI agents, MongoDB integration, OpenAI API
+- Frontend: React dashboard with animated UI, goal management interface
+- All project files now included for complete IntentOS system"
+
+# Add frontend files to staging (after resolving submodule issues)
+git add frontend/
+
+# Commit frontend changes
+git commit -m "Complete IntentOS codebase
+
+- Backend: Full FastAPI application with AI agents, MongoDB, OpenAI integration
+- Frontend: Complete React dashboard with animated UI and goal management
+- All source code, dependencies, and configuration files included
+- Ready for deployment and demonstration"
+
+# Push to GitHub
+git push origin main
+```
+
 ### 2. Backend Setup
 
 #### Create Virtual Environment
